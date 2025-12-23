@@ -1,0 +1,6 @@
+equipment_id,equipment_type,running_hours,energy_kwh,fault_occurred,fault_type,downtime_hours,last_maintenance_days,failure_next_30_days
+Transformer-1,Transformer,20,450,1,Overheating,4,35,1
+Motor-1,Motor,18,320,0,None,0,12,0
+Panel-1,Panel,24,150,0,None,0,20,0
+Motor-2,Motor,22,380,1,BearingFailure,3,40,1
+Transformer-2,Transformer,16,410,0,None,0,15,0
